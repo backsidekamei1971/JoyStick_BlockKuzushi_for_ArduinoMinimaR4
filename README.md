@@ -1,3 +1,3 @@
 【Groveジョイスティック】で【ArduinoMinimaR4】でもジョイスティック型ブロック崩し<br>
-<img width="1318" height="1056" alt="IMG_9237" src="https://github.com/user-attachments/assets/7a1df6af-e874-4eea-af16-12db522b2369" />
+<img width="1395" height="873" alt="IMG_9424" src="https://github.com/user-attachments/assets/302d0681-e712-40ec-82dc-83a56d676ed1" />
 # JoyStick_BlockKuzushi_for_ArduinoMinimaR4
